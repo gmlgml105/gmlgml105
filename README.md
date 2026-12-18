@@ -36,4 +36,15 @@ Figma에서 화면을 설계하던 디자이너에서 출발해,<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gmlgml105/gmlgml105/output/github-contribution-grid-snake-dark.svg">
-  <img alt="snake" src="https://raw.githubusercontent.com/gmlgml105/gmlgml105/output/g
+  <img alt="snake" src="https://raw.githubusercontent.com/gmlgml105/gmlgml105/output/github-contribution-grid-snake.svg">
+</picture>
+
+<br><br>
+
+<img src="./profile-3d-contrib/profile-season-animate.svg">
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCD4AD,50:D9CCFB,100:BCDAFE&height=100&section=footer">
+
+</div>
