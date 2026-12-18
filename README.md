@@ -1,6 +1,5 @@
 <div align="center">
-
-<img src="./banner.png" width="100%" alt="Hyusoo Kim · Product builder who ships ideas">
+<img src="./card_C_Hyusoo_Kim.png" width="100%" alt="Hyusoo Kim · Product builder who ships ideas">
 
 <br><br>
 
