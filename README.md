@@ -1,3 +1,5 @@
+<img src="./github-banner-dev.png" width="100%">
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:667eea,100:764ba2&height=220&section=header&text=gmlgml105&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Design%20%26%20Code&descSize=20&descAlignY=60">
